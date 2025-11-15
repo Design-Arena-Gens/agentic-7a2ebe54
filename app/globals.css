@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  color: #fff;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+  padding: 40px 20px;
+  margin-bottom: 40px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.quotes-grid {
+  display: grid;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.quote-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.quote-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+}
+
+.quote-arabic {
+  font-size: 1.3rem;
+  line-height: 2;
+  margin-bottom: 20px;
+  text-align: right;
+  direction: rtl;
+  font-weight: 500;
+  color: #ffd700;
+}
+
+.quote-albanian {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  font-style: italic;
+}
+
+.quote-context {
+  font-size: 0.95rem;
+  opacity: 0.85;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.footer {
+  text-align: center;
+  padding: 30px 20px;
+  opacity: 0.8;
+  font-size: 0.9rem;
+}
+
+.icon {
+  display: inline-block;
+  margin-right: 8px;
+  font-size: 1.3rem;
+}
+
+@media (max-width: 768px) {
+  .header h1 {
+    font-size: 2rem;
+  }
+
+  .header p {
+    font-size: 1rem;
+  }
+
+  .quote-card {
+    padding: 20px;
+  }
+
+  .quote-arabic {
+    font-size: 1.1rem;
+  }
+
+  .quote-albanian {
+    font-size: 1rem;
+  }
+}
